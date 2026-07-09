@@ -101,6 +101,32 @@ Reference: No test files were found in the repository — create `tests/` as par
 - Build a **visual solver animation** that shows how the puzzle logic works.
 - Create a **`prompts.json`** file that stores your favorite Copilot prompt templates.
 
+**Rubric Guidance & Evidence**
+
+- **Milestones & Screenshots (what to capture):**
+  - **Testing framework setup:** show Copilot assisting with installing/configuring the test runner (e.g., `pytest`), adding `tests/` and a sample test. Example screenshot files: `copilot_instruction_prompt.png` or `copilot_apply_instruction.png`.
+  - **Unique-solution generator:** show the prompt and resulting code flow where Copilot suggested generator/solver logic and you enforced uniqueness via a `count_solutions()` early-exit check. Example screenshot files: `copilot_fixerror.png` or `copilot_instruction_prompt.png`.
+  - **Top-10 leaderboard + persistence:** show Copilot helping implement `localStorage` save/load, the UI table, and sorting logic. Example screenshot files: `copilot_add_additional_features.png` or `copilot_add_additional_features2.png`.
+  - **3×3 grid styling:** show before/after CSS and Copilot-assisted suggestions that produced the alternating 3×3 block styling. Example screenshot file: `before-refactor.png`.
+
+- **Responsible Copilot usage (what to document):**
+  - **Evaluate suggestions:** document that you ran, read, and tested Copilot-proposed code instead of accepting it verbatim.
+  - **Reject or modify incorrect outputs:** give concrete examples (for instance, replacing a naive random removal approach with a uniqueness-checked removal loop; adding input validation to endpoints).
+  - **Use Copilot as an assistant:** record the prompts you used, explain why a particular suggestion was accepted, and note edits applied to correct logic or style.
+
+- **Screenshot labeling & context:**
+  - Use clear filenames as shown above and add short captions describing: (1) the Copilot prompt used, (2) the suggestion produced, and (3) the edits you made.
+  - Include short before/after code snippets in the same image or adjacent text to make it easy for reviewers to see changes.
+
+Run the full test suite locally after installing dependencies with:
+
+```
+pip install -r starter/requirements.txt
+pytest -q
+```
+
+These steps and screenshots will make it explicit how Copilot assisted, what you validated, and how the final implementation meets the rubric.
+
 ---
 
 Files inspected for this summary: [starter/app.py](starter/app.py#L1-L400), [starter/sudoku_logic.py](starter/sudoku_logic.py#L1-L400), [starter/templates/index.html](starter/templates/index.html#L1-L400), [starter/static/main.js](starter/static/main.js#L1-L400), [starter/static/styles.css](starter/static/styles.css#L1-L400), [README.md](README.md#L1-L400).

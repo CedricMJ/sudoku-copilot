@@ -1,18 +1,75 @@
 <!doctype html>
 <html>
+
 <head>
   <meta charset="utf-8">
   <title>Sudoku Game</title>
   <link rel="stylesheet" href="/static/styles.css">
 </head>
+
 <body>
   <h1>Sudoku Game</h1>
+  <div class="toolbar">
+    <label for="difficulty">Difficulty:</label>
+    <select id="difficulty" name="difficulty">
+      <option value="easy">Easy</option>
+      <option value="medium" selected>Medium</option>
+      <option value="hard">Hard</option>
+    </select>
+  </div>
   <div id="sudoku-board"></div>
   <div class="controls">
     <button id="new-game">New Game</button>
+    <button id="hint-button">Hint</button>
     <button id="check-solution">Check Solution</button>
+    <button id="solve-animation">Solve Animation</button>
     <span id="message"></span>
   </div>
+  <div class="status-bar">
+    <span id="timer">Time: 00:00</span>
+    <span id="hint-count">Hints: 0</span>
+    <label class="toggle-switch">
+      <input type="checkbox" id="note-mode-toggle">
+      <span class="slider"></span>
+      Note mode
+    </label>
+    <label class="toggle-switch">
+      <input type="checkbox" id="dark-mode-toggle">
+      <span class="slider"></span>
+      Dark mode
+    </label>
+  </div>
+  <div class="number-usage" aria-label="Number usage">
+    <span>Numbers used:</span>
+    <div class="number-chips">
+      <button type="button" class="number-chip" data-number="1">1 <span class="count">0</span></button>
+      <button type="button" class="number-chip" data-number="2">2 <span class="count">0</span></button>
+      <button type="button" class="number-chip" data-number="3">3 <span class="count">0</span></button>
+      <button type="button" class="number-chip" data-number="4">4 <span class="count">0</span></button>
+      <button type="button" class="number-chip" data-number="5">5 <span class="count">0</span></button>
+      <button type="button" class="number-chip" data-number="6">6 <span class="count">0</span></button>
+      <button type="button" class="number-chip" data-number="7">7 <span class="count">0</span></button>
+      <button type="button" class="number-chip" data-number="8">8 <span class="count">0</span></button>
+      <button type="button" class="number-chip" data-number="9">9 <span class="count">0</span></button>
+    </div>
+  </div>
+  <section class="scoreboard-panel">
+    <h2>Top 10 Times</h2>
+    <div id="scoreboard-message">Select a difficulty and play to populate the leaderboard.</div>
+    <table id="scoreboard-table">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Name</th>
+          <th>Time</th>
+          <th>Hints</th>
+          <th>Date</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </section>
   <script src="/static/main.js"></script>
 </body>
+
 </html>

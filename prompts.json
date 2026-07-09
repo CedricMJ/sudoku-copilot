@@ -1,0 +1,7 @@
+{
+  "new_game": "Create a clean Flask Sudoku web app with unique-solution generation, hints, dark mode, and local leaderboard.",
+  "accessibility": "Ensure the UI meets WCAG 2.1 AA standards with keyboard navigation, ARIA labels, and sufficient contrast.",
+  "refactor": "Refactor the existing Flask Sudoku backend and frontend to separate logic, add validation, and improve maintainability.",
+  "testing": "Add pytest coverage for Sudoku generator uniqueness, solver correctness, and endpoint validation.",
+  "frontend": "Implement note-taking, number usage tracking, and interactive solver animations in vanilla JavaScript."
+}
